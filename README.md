@@ -3,7 +3,7 @@
 
 <div align="center">
 
-`Wuhan - 2026-12-07`
+`Wuhan - 2026-12-08`
 
 <table style="border-collapse: collapse; width: auto; margin: auto;">
 <tr>
@@ -31,7 +31,7 @@ New Moon
 </tr><tr><th>Wind</th>
 </tr></table>
 
-*Updated at: 2026-12-06 16:00 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
+*Updated at: 2026-12-07 20:18 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
 
 
 <!-- HOURLY-END -->
@@ -41,7 +41,7 @@ New Moon
 
 <div align="center">
 
-`Wuhan - 2026-12-07`
+`Wuhan - 2026-12-08`
 
 <table style="border-collapse: collapse; width: auto; margin: auto;">
 <tr>
@@ -63,15 +63,15 @@ New Moon
 
 <table>
 <tr><th>Date</th>
-<td>2026-12-07</td><td>2026-12-08</td><td>2026-12-09</td></tr><tr><th>Weather</th>
-<td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td></tr><tr><th>Condition</th>
-<td width="200px">Light drizzle</td><td width="200px">Light drizzle</td><td width="200px">Patchy rain nearby</td></tr><tr><th>Moon Phase</th>
-<td>New Moon</td><td>New Moon</td><td>New Moon</td></tr><tr><th>Moon</th>
-<td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/New Moon.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td><td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/New Moon.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td><td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/New Moon.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td></tr><tr><th>Temperature</th>
-<td>4.9 - 11.7 °C</td><td>3.0 - 4.7 °C</td><td>2.6 - 4.5 °C</td></tr><tr><th>Wind</th>
-<td>22.7 kph</td><td>22.0 kph</td><td>20.9 kph</td></tr></table>
+<td>2026-12-08</td><td>2026-12-09</td><td>2026-12-10</td></tr><tr><th>Weather</th>
+<td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td></tr><tr><th>Condition</th>
+<td width="200px">Light drizzle</td><td width="200px">Patchy rain nearby</td><td width="200px">Smoky haze</td></tr><tr><th>Moon Phase</th>
+<td>New Moon</td><td>New Moon</td><td>Waxing Crescent</td></tr><tr><th>Moon</th>
+<td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/New Moon.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td><td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/New Moon.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td><td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/Waxing Crescent.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td></tr><tr><th>Temperature</th>
+<td>2.9 - 4.9 °C</td><td>2.7 - 4.6 °C</td><td>3.1 - 7.4 °C</td></tr><tr><th>Wind</th>
+<td>22.3 kph</td><td>20.5 kph</td><td>10.1 kph</td></tr></table>
 
-*Updated at: 2026-12-06 16:00 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
+*Updated at: 2026-12-07 20:18 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
 
 
 <!-- MULTI-DAY-END -->
