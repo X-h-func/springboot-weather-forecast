@@ -3,7 +3,7 @@
 
 <div align="center">
 
-`Wuhan - 2026-12-10`
+`Wuhan - 2026-12-11`
 
 <table style="border-collapse: collapse; width: auto; margin: auto;">
 <tr>
@@ -31,7 +31,7 @@ Waxing Crescent
 </tr><tr><th>Wind</th>
 </tr></table>
 
-*Updated at: 2026-12-09 21:53 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
+*Updated at: 2026-12-10 23:38 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
 
 
 <!-- HOURLY-END -->
@@ -41,7 +41,7 @@ Waxing Crescent
 
 <div align="center">
 
-`Wuhan - 2026-12-10`
+`Wuhan - 2026-12-11`
 
 <table style="border-collapse: collapse; width: auto; margin: auto;">
 <tr>
@@ -63,15 +63,15 @@ Waxing Crescent
 
 <table>
 <tr><th>Date</th>
-<td>2026-12-10</td><td>2026-12-11</td><td>2026-12-12</td></tr><tr><th>Weather</th>
-<td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/296.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td></tr><tr><th>Condition</th>
-<td width="200px">Smoky haze</td><td width="200px">Patchy rain nearby</td><td width="200px">Light rain</td></tr><tr><th>Moon Phase</th>
+<td>2026-12-11</td><td>2026-12-12</td><td>2026-12-13</td></tr><tr><th>Weather</th>
+<td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td><td style="padding: 0;"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" alt="Weather Condition Icon" style="width:50px; height:50px;"/></td></tr><tr><th>Condition</th>
+<td width="200px">Smoky haze</td><td width="200px">Light drizzle</td><td width="200px">Patchy rain nearby</td></tr><tr><th>Moon Phase</th>
 <td>Waxing Crescent</td><td>Waxing Crescent</td><td>Waxing Crescent</td></tr><tr><th>Moon</th>
 <td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/Waxing Crescent.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td><td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/Waxing Crescent.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td><td style="padding: 10;"><img src="https://raw.githubusercontent.com/MaarceloLuiz/springboot-weather-forecast/main/assets/img/Waxing Crescent.png" alt="Moon Phase Icon" style="width:40px; height:40px;"/></td></tr><tr><th>Temperature</th>
-<td>2.5 - 8.7 °C</td><td>6.3 - 8.6 °C</td><td>5.4 - 7.2 °C</td></tr><tr><th>Wind</th>
-<td>9.0 kph</td><td>9.7 kph</td><td>13.0 kph</td></tr></table>
+<td>6.6 - 10.9 °C</td><td>6.3 - 7.7 °C</td><td>3.8 - 6.1 °C</td></tr><tr><th>Wind</th>
+<td>9.4 kph</td><td>14.0 kph</td><td>19.8 kph</td></tr></table>
 
-*Updated at: 2026-12-09 21:53 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
+*Updated at: 2026-12-10 23:38 by [MaarceloLuiz/springboot-weather-forecast](https://github.com/MaarceloLuiz/springboot-weather-forecast)*
 
 
 <!-- MULTI-DAY-END -->
